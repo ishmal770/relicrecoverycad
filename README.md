@@ -1,0 +1,1 @@
+I couldn't add my file to my complete CAD, as it was a too big file. Check out my actual CAD here: https://cad.onshape.com/documents/14c2db40262a66a1e817191b/w/a499b990b471054e3fb2cb78/e/d3d0c4e654c2483207879c85?renderMode=0&uiState=6933b2dee872d53d0ab49c01
